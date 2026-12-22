@@ -1,0 +1,6 @@
+{
+  "name": "பயிர் மொழி (Paiyir Mozhi)",
+  "description": "Smart AI crop disease detection and preventive guidance app for Tamil and English-speaking farmers covering pepper, potato, and tomato crops.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
